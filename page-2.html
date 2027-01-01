@@ -1,0 +1,8 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Everything after part 1</title><style>@font-face{font-family:I;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}@font-face{font-family:I;font-weight:500;src:url(fonts/instrument-sans-latin-500-normal.woff2)}@font-face{font-family:"Baloo Da 2";font-weight:700;src:url(fonts/baloo-da-2-bengali-800-normal.woff2);unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}@font-face{font-family:"Baloo Da 2";font-weight:700;src:url(fonts/baloo-da-2-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2013-2026}</style>
+<canvas id="o"></canvas><div id="v" style="width:64px;height:36px"><canvas id="c" style="width:64px;height:36px"></canvas></div>
+<script>window.requestAnimationFrame=()=>0;window.ResizeObserver=class{observe(){}};
+const q=new URLSearchParams(location.search);window.SCALE=+(q.get('scale')||2);window.JOIN=1;
+const add=f=>new Promise((r,j)=>{const s=document.createElement('script');s.src=f;s.onload=r;s.onerror=()=>j(Error('missing '+f));document.body.append(s)}),words=f=>fetch(f).then(r=>r.text());
+window.ready=(async()=>{window.FILM=await(await fetch('film.json')).json();await document.fonts.load('700 60px "Baloo Da 2"','রঙ');await document.fonts.load('700 60px "Baloo Da 2"','a');
+for(const f of['lib/three.min.js','data/measured.js','world/place.js','world/rules.js','world/story.js','world/blocks.js','scenes/2-photos-to-dots.js','world/people.js','world/map.js','world/life.js'])await add(f);
+await window.ready2;window.MORE=(await Promise.all(['scenes/4-intro-rules-ending.js'].map(words))).join('\n');await add('scenes/3-dots-to-painting.js');await window.ready4})()</script>

@@ -1,0 +1,136 @@
+{
+  "title": "Can I rebuild my street with just my phone",
+  "fps": 30,
+  "text": {"size": 42, "y": 992},
+  "colours": {"keep": "#ffd23f", "miss": "#ff4d5e", "photoA": "#7fd6ff", "photoB": "#ffb26b", "bar": "#5aa9e6", "go": "#3ddc97", "spaceLight": "#141c2b", "spaceDark": "#070a11"},
+  "rulesStartAt": {"sun": 3.6, "traffic": 20, "people": 37, "bars": 69, "ending": 79.6, "end": 94},
+  "scenes": [
+    {"name": "intro", "page": "page-2.html", "draw": "iseek", "start": 0, "frames": 564, "captions": "intro", "code": ["scenes/2-photos-to-dots.js", "scenes/3-dots-to-painting.js", "scenes/4-intro-rules-ending.js"], "about": "From the painting back to one photo on a phone"},
+    {"name": "numbers", "page": "page-1.html", "draw": "seek", "start": 0, "frames": 268, "captions": "part 1", "code": ["scenes/1-numbers-to-fingerprint.js"], "about": "The photo is only numbers"},
+    {"name": "help-colour", "page": "page-1.html", "draw": "hseek", "start": 100, "frames": 186, "captions": "help: colour", "code": ["scenes/1-numbers-to-fingerprint.js", "scenes/1-help.js"], "about": "Three numbers make a colour"},
+    {"name": "patch", "page": "page-1.html", "draw": "seek", "start": 8.933333333333334, "frames": 241, "captions": "part 1", "code": ["scenes/1-numbers-to-fingerprint.js"], "about": "A patch slides over the photo"},
+    {"name": "help-difference", "page": "page-1.html", "draw": "hseek", "start": 200, "frames": 258, "captions": "help: difference", "code": ["scenes/1-numbers-to-fingerprint.js", "scenes/1-help.js"], "about": "What the height of the ground means"},
+    {"name": "corners", "page": "page-1.html", "draw": "seek", "start": 16.966666666666665, "frames": 735, "captions": "part 1", "code": ["scenes/1-numbers-to-fingerprint.js"], "about": "Flat, edge, corner, and the arrows"},
+    {"name": "help-cloud", "page": "page-1.html", "draw": "hseek", "start": 300, "frames": 219, "captions": "help: cloud", "code": ["scenes/1-numbers-to-fingerprint.js", "scenes/1-help.js"], "about": "Why arrows and not colours"},
+    {"name": "fingerprint", "page": "page-1.html", "draw": "seek", "start": 41.46666666666667, "frames": 571, "captions": "part 1", "code": ["scenes/1-numbers-to-fingerprint.js"], "about": "128 numbers, compared"},
+    {"name": "matches", "page": "page-2.html", "draw": "seek", "start": 0, "frames": 238, "captions": "part 2", "code": ["scenes/2-photos-to-dots.js"], "about": "609 guesses, then out into space"},
+    {"name": "help-eyes", "page": "page-2.html", "draw": "qseek", "start": 400, "frames": 360, "captions": "help: two eyes", "code": ["scenes/2-photos-to-dots.js", "scenes/3-dots-to-painting.js", "scenes/4-intro-rules-ending.js"], "about": "Hold up a finger"},
+    {"name": "cameras", "page": "page-2.html", "draw": "seek", "start": 7.933333333333334, "frames": 1847, "captions": "part 2", "code": ["scenes/2-photos-to-dots.js"], "about": "Where did I stand, and everything moves together"},
+    {"name": "walls", "page": "page-2.html", "draw": "seek", "start": 69.5, "frames": 1049, "captions": "part 3", "code": ["scenes/2-photos-to-dots.js", "scenes/3-dots-to-painting.js"], "about": "Dots become walls, colours show how sure each one is"},
+    {"name": "help-size", "page": "page-2.html", "draw": "qseek", "start": 500, "frames": 285, "captions": "help: toy or real", "code": ["scenes/2-photos-to-dots.js", "scenes/3-dots-to-painting.js", "scenes/4-intro-rules-ending.js"], "about": "Why the size is missing"},
+    {"name": "street", "page": "page-2.html", "draw": "seek", "start": 104.46666666666667, "frames": 1201, "captions": "part 3", "code": ["scenes/2-photos-to-dots.js", "scenes/3-dots-to-painting.js"], "about": "Real colours, simple shapes, then the painting"},
+    {"name": "rules", "page": "page-2.html", "draw": "aseek", "start": 0, "frames": 2820, "captions": "rules and ending", "code": ["scenes/2-photos-to-dots.js", "scenes/3-dots-to-painting.js", "scenes/4-intro-rules-ending.js"], "about": "Sun, traffic, ten people, and what is real"}
+  ],
+  "captions": {
+    "part 1": [
+      [0.5, 2.4, "This is my street."],
+      [3.3, 5.5, "Come closer, and it disappears."],
+      [6.2, 8.9, "All that is left is numbers."],
+      [10.9, 13.5, "So how could it know this corner again, from over there?"],
+      [15.5, 16.93, "Slide a small patch around. How much does it change?"],
+      [18.2, 20.1, "Plain road looks the same everywhere."],
+      [22.6, 24.8, "An edge looks the same along one line."],
+      [27.2, 29.8, "A corner fits in only one place."],
+      [31.7, 34.4, "So it keeps the places that stand out, big and small."],
+      [39.7, 41.43, "For each one, it keeps only how the light changes."],
+      [45.3, 47.4, "128 numbers. A fingerprint."],
+      [49.1, 51.8, "The same corner, seen from somewhere else."],
+      [52.9, 55.4, "A different place."],
+      [57.6, 60.2, "Now it can recognise."]
+    ],
+    "help: colour": [
+      [0.4, 3.3, "Each square holds three numbers: how much red, green and blue."],
+      [3.6, 5.9, "Mix them, and you get its colour."]
+    ],
+    "help: difference": [
+      [0.4, 2.6, "How does it compare? Keep one patch still."],
+      [2.9, 5, "Move the other one a little."],
+      [5.3, 8.1, "The more the picture changes, the higher the ground rises."]
+    ],
+    "help: cloud": [
+      [0.3, 2.4, "Each arrow points towards the brighter side."],
+      [2.8, 4.9, "A cloud can change every colour."],
+      [5.2, 7, "But the arrows stay the same."]
+    ],
+    "part 2": [
+      [1.3, 4.7, "It makes a guess for every detail it can. Some are wrong."],
+      [8.2, 10.9, "Each photo only gives a direction. Two directions cross at one spot."],
+      [12.2, 15.2, "If I barely move, the lines are almost the same. Distance blurs."],
+      [15.6, 18.2, "If I walk a few steps, it sharpens."],
+      [19.2, 21.9, "But nobody told it where I stood the second time."],
+      [22.3, 26.3, "So it tries a place, and counts how many lines cross."],
+      [26.7, 28.7, "A wrong place makes almost everything miss."],
+      [29, 31, "A better place, and more of them cross."],
+      [31.3, 33.9, "The right place makes hundreds cross at once."],
+      [34.3, 36.4, "What still misses was a wrong guess."],
+      [37.7, 41.6, "Then the other photos join in, one at a time."],
+      [42.9, 46.2, "White is where a photo sees this corner. Yellow is where the model puts it."],
+      [46.7, 50.6, "So every camera and every dot moves a little, until the misses shrink."],
+      [53.2, 56.4, "37 views, all placed using nothing but the pictures."],
+      [60.4, 63.6, "Stand where I stood, and the dots fall into place."],
+      [65.2, 69.3, "It still has no idea what a street is."]
+    ],
+    "part 3": [
+      [2.3, 5.2, "Fly up to a wall, and there is no wall."],
+      [5.5, 7.6, "Only dots, with nothing between them."],
+      [8, 10.5, "So it slides a flat sheet through them, and counts the dots it touches."],
+      [11, 13.7, "Most places touch almost nothing."],
+      [14, 16.8, "So it turns, and shifts, and counts again."],
+      [17.2, 19.4, "Here it touches the most. This must be a wall."],
+      [19.7, 22.9, "Do that for every wall, and the corner gets its shape."],
+      [23.5, 25.7, "Green is measured."],
+      [26, 28.2, "Yellow is estimated."],
+      [28.5, 31.2, "Pink was never filmed. I made it up to close the gaps."],
+      [31.6, 34.4, "And the true size is still a guess, give or take 15%."],
+      [35.5, 37.9, "Now the colours. But something is always in the way."],
+      [38.2, 40.5, "So watch one single spot for three seconds."],
+      [40.8, 43, "Put its colours in order, and take the middle one."],
+      [43.2, 45.3, "Do that for every spot, and the traffic is gone."],
+      [46, 48.7, "Hang that empty street on the walls."],
+      [49.3, 52.4, "And I can go where I never stood."],
+      [52.8, 55.7, "Grey is what my phone never saw."],
+      [56.2, 58.6, "But in a photo, the sunlight is stuck."],
+      [58.9, 62.3, "So I build it again from simple shapes, and the sun is mine to move."],
+      [69.4, 73, "The same corner, now painted by the computer."]
+    ],
+    "intro": [
+      [0.8, 3.2, "Nobody filmed this."],
+      [4.4, 6.5, "Under the paint, there are simple shapes."],
+      [7, 9.4, "Under the shapes, there are dots."],
+      [10, 12.7, "And under the dots, a few photos from my phone."]
+    ],
+    "rules and ending": [
+      [0.3, 3.3, "But a picture is not a world yet. A world needs rules."],
+      [4.3, 7.1, "First rule: light. Date, time and place tell you where the sun is."],
+      [10.2, 12.4, "The shadows in my photos agree."],
+      [13.4, 17, "So I can have any hour of any day."],
+      [20.6, 23.6, "Second rule: every driver wants speed, but keeps a gap."],
+      [24, 27, "The gap shrinks, so this one slows down."],
+      [30, 33, "One person crosses, and a queue grows backwards."],
+      [33.3, 36.4, "Nobody planned it. It comes from one small rule."],
+      [37.5, 40.4, "Third rule: people need things, and they remember."],
+      [40.8, 43.7, "Rahim shares his umbrella with Habib."],
+      [44.4, 50.6, "Four days later, Rahim walks through the rain and gets soaked."],
+      [51.3, 55.2, "He falls ill, and his tea stall stays closed."],
+      [55.8, 59.4, "So Habib, who remembers, runs it for him."],
+      [59.8, 63.5, "I never wrote that story. I only wrote the rules."],
+      [64.2, 68.4, "Take away that one shower, and Rahim is simply at work."],
+      [69.6, 72.4, "So what makes stories happen?"],
+      [75.4, 79, "Without memory, almost nothing leads to anything."],
+      [80.6, 83.6, "This corner is real."],
+      [84.2, 87.2, "These people are not."],
+      [88.4, 92.6, "What should happen here next?"]
+    ],
+    "help: two eyes": [
+      [0.4, 2.7, "Try this. Hold up a finger."],
+      [3, 6, "Close one eye, then the other."],
+      [6.3, 8.9, "The finger jumps. Things far away barely move."],
+      [9.2, 11.8, "That jump is the distance. Two photos work like two eyes."]
+    ],
+    "help: toy or real": [
+      [0.3, 3.2, "Why? A toy close by and a real one far away"],
+      [3.2, 5.4, "look the same in a photo."],
+      [5.8, 9.2, "So photos give the shape, but not the size. One tape measure would."]
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Part 1</title><style>@font-face{font-family:I;font-weight:600;src:url(fonts/instrument-sans-latin-600-normal.woff2)}@font-face{font-family:I;font-weight:500;src:url(fonts/instrument-sans-latin-500-normal.woff2)}</style>
+<canvas id="o"></canvas>
+<script>const q=new URLSearchParams(location.search);window.SCALE=+(q.get('scale')||2);window.JOIN=1;
+const add=f=>new Promise((r,j)=>{const s=document.createElement('script');s.src=f;s.onload=r;s.onerror=()=>j(Error('missing '+f));document.body.append(s)}),words=f=>fetch(f).then(r=>r.text());
+window.ready=(async()=>{window.FILM=await(await fetch('film.json')).json();for(const f of['lib/three.min.js','scenes/1-numbers-to-fingerprint.js','scenes/1-help.js'])await add(f);await window.ready1})()</script>
