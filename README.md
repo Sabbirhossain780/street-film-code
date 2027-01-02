@@ -59,3 +59,9 @@ Use only pictures with faces, number plates and signs already blurred. The traff
 ## Borrowed parts
 
 `lib/three.min.js` is three.js (MIT licence). The fonts in `fonts/` are Instrument Sans and Baloo Da 2 (SIL Open Font License 1.1).
+
+## Licence
+
+The code is under the MIT licence: use it, change it and share it, and keep the copyright note. The pictures in `pictures/` and the photo data in `data/` are not part of that. You may use them to run this project yourself, but ask before any other use. See `pictures/LICENSE.txt`.
+
+To make your own film, put your own photos there.

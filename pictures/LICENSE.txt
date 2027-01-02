@@ -1,0 +1,7 @@
+Copyright (c) 2027 Sabbir Hossain Muni. All rights reserved.
+
+The pictures in this folder, and the files in data/ that were made from photos,
+are not covered by the MIT licence in the main folder. They are here so that the
+code can be run and studied. You may download them to run this project on your
+own computer. For any other use, such as publishing, sharing or changing them,
+ask first.
